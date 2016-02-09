@@ -25,7 +25,7 @@ Provide username, password **of any repository** just to authenticate github API
 **NOTE :**
 With authentication, 5000 calls can be made to github API. SO, if you have decent number of users (_less than 5000_) it can be used.
 
-    
+Check [test case](https://github.com/devender-yadav/GitUserDetailsFinder/blob/master/src/test/java/com/dev/UserDetailsTest.java) for more details.    
 
 
 

@@ -1,6 +1,3 @@
-# Starting with GitUserDetailsFinder
-
-
 
 ## How to Use
 

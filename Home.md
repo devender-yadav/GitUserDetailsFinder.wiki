@@ -18,7 +18,7 @@ This project is using github API. Without authentication, 60 calls can be made t
 
 All you have to do is provide ORG_NAME, REPO_NAME, UserType (It can be **FORKS**, **SUBSCRIBERS**, **STARGAZERS**), userName, password. 
 
-    List<UserDetail> userDetailList = GitUsersDetails.getUserDetails(ORG_NAME, REPO_NAME, UserType.SUBSCRIBERS,userName, password);
+    List<UserDetail> userDetailList = GitUsersDetails.getUserDetails(ORG_NAME, REPO_NAME, UserType.SUBSCRIBERS, userName, password);
 
 Provide username, password **of any repository** just to authenticate github API. 
 

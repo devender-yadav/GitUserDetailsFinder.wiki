@@ -30,3 +30,4 @@ Check [test case](https://github.com/devender-yadav/GitUserDetailsFinder/blob/ma
 
 1. Token Based Authentication
 2. oauth
+3. Logging
